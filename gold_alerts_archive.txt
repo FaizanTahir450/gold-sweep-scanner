@@ -146,3 +146,8 @@
 
 🟢 Bullish sweep:
   • 15m @ 3,596.98  ⭐76  · SL 3,585.88 · TP 3,619.18  · candle 20 Nov 00:45 UTC
+============================================================
+🥇 Gold sweep — XAUUSD (TradingView PEPPERSTONE:XAUUSD) — 26 Nov 2026 02:42 UTC
+
+🔴 Bearish sweep:
+  • 15m @ 3,585.56  ⭐66  · SL 3,591.39 · TP 3,573.90  · candle 26 Nov 02:15 UTC
